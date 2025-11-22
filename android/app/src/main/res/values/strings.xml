@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EasAcc Task</string>
+
+    <!-- Facebook Configuration -->
+    <string name="facebook_app_id">1254077926779834</string>
+    <string name="facebook_client_token">eba698890ea6d57284dbb82bf3ad971f</string>
+    <string name="fb_login_protocol_scheme">fb1254077926779834</string>
+</resources>

@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "948781518080",
+    "project_id": "easacc-task-49227",
+    "storage_bucket": "easacc-task-49227.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:948781518080:android:edc6334f5aa9ae73d2b7e5",
+        "android_client_info": {
+          "package_name": "com.easacc.easacc_task"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "948781518080-pdhqq7bmj2j0h8eofn4887sunhgps7ph.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.easacc.easacc_task",
+            "certificate_hash": "361e6a292dcaa36c75c919a43685b64b88f7012c"
+          }
+        },
+        {
+          "client_id": "948781518080-ml9d7857o7huqpq2lfn43l8nd5i7g0pb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChVcYB0BsypA9EliUoZy3E4Rmoi5aUj3g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "948781518080-ml9d7857o7huqpq2lfn43l8nd5i7g0pb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "948781518080-ce87fnl6akk4lm58hjslc0movftoh8bk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.easacc.easacc.task"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
